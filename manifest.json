@@ -165,6 +165,11 @@
       "date": "2026-11-28",
       "path": "entries/2026-11-28.json",
       "sha256": "64f92be79ea79781c9642394592f5bb6248eccb9a434ace4c68d176ffed680e7"
+    },
+    {
+      "date": "2026-11-29",
+      "path": "entries/2026-11-29.json",
+      "sha256": "05c07f1732ab6a5190c894ad694790ff831e3c8ceb86c50bf9b01a6e9b42476d"
     }
   ]
 }
