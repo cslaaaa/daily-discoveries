@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-29",
+  "title": "离线查资料、看懂并查集、转动 3D 馆藏",
+  "intro": "给断网阅读备一份资料，用动画理解连通性，再近看一件博物馆藏品。",
+  "items": [
+    {
+      "id": "kiwix-offline-library",
+      "name": "Kiwix：离线资料库",
+      "category": "效率工具",
+      "summary": "把维基百科等网站的内容打包下载，用 Kiwix 在断网时查阅。",
+      "useCase": "长途出行前，把常查的百科或词典带到手机或电脑上。",
+      "gettingStarted": "打开 Reader 内置目录，挑选所需语言的资料包，先看大小再下载。",
+      "costAndLimits": "阅读器和官方资料包免费；需联网下载，完整百科包可能占用较多空间。",
+      "links": [
+        {
+          "label": "官方下载",
+          "url": "https://get.kiwix.org/en/solutions/applications/"
+        }
+      ],
+      "verifiedOn": "2026-11-29"
+    },
+    {
+      "id": "visualgo-union-find",
+      "name": "VisuAlgo：并查集动画",
+      "category": "学习",
+      "summary": "逐步看两个集合怎么合并，以及查找时路径压缩怎么改变树。",
+      "useCase": "读算法课或学连通分量时，用动画核对自己画的树。",
+      "gettingStarted": "打开中文版，按 Esc 切到探索模式，尝试合并两个不同集合中的元素。",
+      "costAndLimits": "公开动画可免费查看，无需登录。",
+      "links": [
+        {
+          "label": "中文交互页",
+          "url": "https://visualgo.net/zh/ufds"
+        }
+      ],
+      "verifiedOn": "2026-11-29"
+    },
+    {
+      "id": "smithsonian-3d-explorer",
+      "name": "史密森尼学会 3D 馆藏",
+      "category": "艺术",
+      "summary": "在网页上旋转放大馆藏实物模型，查看平面照片难以呈现的结构。",
+      "useCase": "想看看阿波罗 11 号指令舱的外形和细节时，可以从这个馆藏找。",
+      "gettingStarted": "在 3D 目录搜索 Apollo 11，打开指令舱模型；需要复用时勾选 CC0 筛选。",
+      "costAndLimits": "网页浏览免费；下载和复用前查看具体条目的文件与授权，只有注明 CC0 的资产才按 CC0 使用。",
+      "links": [
+        {
+          "label": "官方 3D 目录",
+          "url": "https://3d.si.edu/explore"
+        }
+      ],
+      "verifiedOn": "2026-11-29"
+    }
+  ]
+}
