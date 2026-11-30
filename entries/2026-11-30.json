@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "date": "2026-11-30",
-  "title": "用提交图看懂 Git 分支",
-  "intro": "今天只选一个可动手的工具：在网页里提交一次，看分支指针怎么移动。",
+  "title": "练 Git 分支，查杭州雷达",
+  "intro": "一个网页沙盒练 Git，一张可逐帧切换的雷达图查杭州天气实况。",
   "items": [
     {
       "id": "gitee-learn-git-branching",
@@ -16,6 +16,22 @@
         {
           "label": "Gitee 中文练习入口",
           "url": "https://help.gitee.com/learn-Git-Branching/?locale=zh_CN"
+        }
+      ],
+      "verifiedOn": "2026-11-30"
+    },
+    {
+      "id": "nmc-hangzhou-radar",
+      "name": "中央气象台：杭州单站雷达",
+      "category": "生活",
+      "summary": "大陆直连：未验证。逐帧查看杭州附近的雷达回波，对比它的位置和强弱变化。",
+      "useCase": "出门前想知道附近的回波有没有在靠近时，可以对比最近几个时次；雷达实况不是降雨预报。",
+      "gettingStarted": "打开杭州雷达图，点上一帧（左箭头），对比前后两张图的时间与回波位置。也可以按城市切到其他站点。",
+      "costAndLimits": "免费查看，无需登录或安装。已在云端浏览器切换前一帧，确认前后两张图均加载；未从大陆普通网络验证页面及图片加载。",
+      "links": [
+        {
+          "label": "杭州雷达实况",
+          "url": "https://m.nmc.cn/publish/radar/zhe-jiang/hang-zhou.htm"
         }
       ],
       "verifiedOn": "2026-11-30"
