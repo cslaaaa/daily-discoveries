@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-01",
+  "title": "查每月物价，修正太淡的文字",
+  "intro": "一张表看物价分项，一次点按把浅灰文字换成达标色。",
+  "items": [
+    {
+      "id": "nbs-monthly-cpi-table",
+      "name": "国家数据：月度 CPI 分类表",
+      "category": "学习",
+      "summary": "大陆直连：未验证。按月查全国居民消费价格指数，把总指数和餐饮、居住等分项放在同一张表里看。",
+      "useCase": "看到物价同比变化时，自己查食品烟酒及在外餐饮、居住等分类是否同向变化。",
+      "gettingStarted": "打开月度数据，在左侧选「价格指数 → 居民消费价格分类指数（上年同月=100）→ 全国…（2026-）」。例如全国总指数 2026 年 2 月为 101.3，即同比上涨 1.3%。",
+      "costAndLimits": "公开查询免费，云浏览器未登录实测月度表能显示总指数和分项；未实测大陆无代理加载数据，也未验证下载。",
+      "links": [
+        {
+          "label": "官方入口",
+          "url": "https://data.stats.gov.cn/dg/website/page.html#/pc/national/monthData"
+        }
+      ],
+      "verifiedOn": "2026-12-01"
+    },
+    {
+      "id": "in5-contrast-color-repair",
+      "name": "in5 配色工具：一键替换建议色",
+      "category": "效率工具",
+      "summary": "大陆直连：未验证。文字太淡时，不只判断对比度，还能点一下建议色，把文字换成达标色。",
+      "useCase": "给白底网页或看板的浅灰小字找一个更清楚、又不用改成纯黑的颜色。",
+      "gettingStarted": "输入文字 #999999、背景 #FFFFFF，再点「正文 AA」建议色；实测换成 #757575 后，正文 AA 从不通过变为通过。",
+      "costAndLimits": "网页免费免登录，云浏览器已实测输入、计算和替换；未实测大陆无代理。只测当前两种颜色，不代表整页符合无障碍要求。",
+      "links": [
+        {
+          "label": "官方入口",
+          "url": "https://in5.cn/tools/duibidu/"
+        }
+      ],
+      "verifiedOn": "2026-12-01"
+    }
+  ]
+}
