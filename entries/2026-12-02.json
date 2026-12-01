@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-02",
+  "title": "查古今押韵，看清英语舌位",
+  "intro": "两个能动手的语言工具：查韵脚分组，比较容易混淆的辅音。",
+  "items": [
+    {
+      "id": "sou-yun-rhyme-systems",
+      "name": "搜韵：古今韵部对照",
+      "category": "艺术",
+      "summary": "大陆直连：未验证。按韵部查字，比较同一对字在平水韵和中华通韵里是否同组。",
+      "useCase": "读诗或写格律诗碰到今音听起来相同的韵脚时，先查所用韵书，不用凭普通话读音猜。",
+      "gettingStarted": "在平水韵总目点「一东」「二冬」，分别找「东」「冬」；再打开「中华通韵·十五雍」，看两字怎样归在同一组。",
+      "costAndLimits": "已在未登录云浏览器打开分组结果，无需付费或安装。未从大陆普通网络核验三组结果页；未测试韵字搜索表单。",
+      "links": [
+        {
+          "label": "平水韵总目",
+          "url": "https://www.sou-yun.cn/QR.aspx"
+        },
+        {
+          "label": "中华通韵·十五雍",
+          "url": "https://www.sou-yun.cn/MQR.aspx?ct=%5D"
+        }
+      ],
+      "verifiedOn": "2026-12-02"
+    },
+    {
+      "id": "seeing-speech-th-s-articulation",
+      "name": "Seeing Speech：对比 /θ/ 和 /s/ 的舌位",
+      "category": "学习",
+      "summary": "大陆直连：未验证。点击国际音标，就能看发音时舌头和牙齿的相对位置。",
+      "useCase": "练 thin 和 sin 时，先看两种发音的动作差别，再自己轮流念一遍。",
+      "gettingStarted": "在辅音表选 Animation，到 Fricative 行依次点 Dental 的 /θ/ 和 Alveolar 的 /s/；看完第一个先关弹窗，再点下一个。",
+      "costAndLimits": "英文网页，无需登录、付费或下载；云浏览器已验证两段动画可播放，未独立核验音轨或大陆直连时的视频加载。",
+      "links": [
+        {
+          "label": "官方音标表",
+          "url": "https://www.seeingspeech.ac.uk/ipa-charts/"
+        }
+      ],
+      "verifiedOn": "2026-12-02"
+    }
+  ]
+}
