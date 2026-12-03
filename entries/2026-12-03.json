@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "title": "查宋代地名，试两步汇编",
+  "intro": "查清临安县归哪里管，再在浏览器里一步步看寄存器怎么变。",
+  "items": [
+    {
+      "id": "chgis-temporal-gazetteer",
+      "name": "时空地名辞典（CHGIS）",
+      "category": "学习",
+      "summary": "大陆直连：未验证。按年代查古地名、行政层级和上下级关系。",
+      "useCase": "看到宋代文献里的「临安」，先分清临安县和临安府。临安县这条记录显示，1128 年属杭州，1129 年起属临安府。",
+      "gettingStarted": "打开临安县条目，在 part of（隶属）下点「临安府」，再在 sub units（下辖）里找「临安县」。",
+      "costAndLimits": "公开条目免费免登录；已核对两级记录及跳转，未在大陆普通网络实测。示例以结构化年代与隶属字段为准。",
+      "links": [
+        {
+          "label": "临安县条目",
+          "url": "https://tgaz.fudan.edu.cn/tgaz/placename/hvd_40097"
+        }
+      ],
+      "verifiedOn": "2026-12-03"
+    },
+    {
+      "id": "venus-riscv-simulator",
+      "name": "Venus RISC-V 汇编模拟器",
+      "category": "开发",
+      "summary": "大陆直连：未验证。无需安装，逐条执行 RISC-V 汇编指令，查看并回退寄存器变化。",
+      "useCase": "用左移举例：执行两步后 t0 为 5，t1 为 40（十六进制 0x28）；点 Prev，t1 回到 0，t0 仍为 5。",
+      "gettingStarted": "在 Editor 逐行输入 addi t0, zero, 5 和 slli t1, t0, 3，再另起两行输入 addi a0, zero, 10 和 ecall。切到 Simulator，点 Assemble & Simulate from Editor，再点两次 Step。",
+      "costAndLimits": "网页免费免登录。云端浏览器实测汇编、单步及回退；未在大陆普通网络验证页面和脚本加载。",
+      "links": [
+        {
+          "label": "Venus 网页模拟器",
+          "url": "https://venus.cs61c.org/"
+        }
+      ],
+      "verifiedOn": "2026-12-03"
+    }
+  ]
+}
