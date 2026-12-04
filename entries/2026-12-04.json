@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-04",
+  "title": "从雷达图估埋深，用 Twine 写分支故事",
+  "intro": "一个练习从回波图估算埋深，一个把同一场景写成两条可试玩的分支。",
+  "items": [
+    {
+      "id": "fibub-gpr-viewer",
+      "name": "fibub：探地雷达剖面查看器",
+      "category": "学习",
+      "summary": "大陆直连：未验证。用内置雷达剖面练习从一条双曲线估算波速和目标埋深。",
+      "useCase": "不用自己的测线文件，也能看看图上的弧线怎样对应到地下目标。",
+      "gettingStarted": "点 Use the made-up example，保留 6 ns 时间零点；开启 Pick a hyperbola，在左侧亮弧的弧顶和两翼同一条亮带上共点五下。",
+      "costAndLimits": "内置示例免费、无需登录或上传；云浏览器实测拟合约 0.10 m/ns、埋深约 0.67 m，合成示例设定埋深为 0.70 m。未在大陆普通网络测试。",
+      "links": [
+        {
+          "label": "雷达查看器",
+          "url": "https://www.fibub.com/science/gpr-viewer/"
+        }
+      ],
+      "verifiedOn": "2026-12-04"
+    },
+    {
+      "id": "twine-branching-stories",
+      "name": "Twine：分支故事编辑器",
+      "category": "艺术",
+      "summary": "大陆直连：未验证。把两三个段落串成读者能自己做选择的短故事。",
+      "useCase": "同一个敲门开场，可以让「开门」与「隔门问是谁」引出不同后果。",
+      "gettingStarted": "点 Story → New，在开场段落写入 [[开门]] 和 [[隔门问是谁]]，补好自动生成的两个段落，再到 Build → Play 试玩。",
+      "costAndLimits": "免费、无需登录；云浏览器实测两条分支均能进入各自结局。草稿保存在当前浏览器，不会自动跨设备同步；未在大陆普通网络测试。",
+      "links": [
+        {
+          "label": "Twine 网页编辑器",
+          "url": "https://twinery.org/2/#/"
+        }
+      ],
+      "verifiedOn": "2026-12-04"
+    }
+  ]
+}
