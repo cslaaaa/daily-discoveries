@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-05",
+  "title": "一句古文的不同写法，和国债曲线的两端",
+  "intro": "用一句古文找对照版本，用两列数据比较长短期国债收益率。",
+  "items": [
+    {
+      "id": "shidianguji-text-search",
+      "name": "识典古籍：跨版本查一句古文",
+      "category": "艺术",
+      "summary": "大陆直连：未验证。按一句古文检索多种古籍版本和注本，结果标出书名、卷次及页码。",
+      "useCase": "核对古文引句的写法和断句。搜索「配天古之極」，可以对照《老子道德经》河上公注本和吴澄《道德真经注》。",
+      "gettingStarted": "打开检索结果，对照河上公注本与吴澄注本的命中片段；换成想找的古文关键词也能查。",
+      "costAndLimits": "本次云端实测，全文搜索和命中片段无需登录；数字文本不代替影印原页，未验证影印功能或大陆普通网络。",
+      "links": [
+        {
+          "label": "全文检索结果",
+          "url": "https://www.shidianguji.com/search/%E9%85%8D%E5%A4%A9%E5%8F%A4%E4%B9%8B%E6%A5%B5?page_from=home_page"
+        }
+      ],
+      "verifiedOn": "2026-12-05"
+    },
+    {
+      "id": "chinabond-treasury-yield-history",
+      "name": "中债：国债收益率历史查询",
+      "category": "生活",
+      "summary": "大陆直连：未验证。按日期和期限筛选中债国债收益率曲线，比较同一天的短端和长端。",
+      "useCase": "以 2026 年 12 月 1 日为例，10 年期为 1.5626%，1 年期为 1.1713%，相差 39.13 个基点。",
+      "gettingStarted": "打开查询页，将曲线选为「中债国债收益率曲线」，任选日期区间，期限保留「全部」后点「查询」。",
+      "costAndLimits": "本次云端实测筛选和读取结果无需登录；未测试下载或大陆普通网络。表格是收益率曲线数据，不是单只债券的成交价。",
+      "links": [
+        {
+          "label": "中债历史查询",
+          "url": "https://yield.chinabond.com.cn/cbweb-pbc-web/pbc/historyQuery?startDate=2026-11-30&endDate=2026-12-01&gjqx=0&qxId=hzsylqx&locale=cn_ZH"
+        }
+      ],
+      "verifiedOn": "2026-12-05"
+    }
+  ]
+}
