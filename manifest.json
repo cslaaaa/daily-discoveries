@@ -2,6 +2,11 @@
   "schemaVersion": 1,
   "entries": [
     {
+      "date": "2026-12-06",
+      "path": "entries/2026-12-06.json",
+      "sha256": "62276c7fc1c0bc6b61aa18e8504119fa2fca226a3f50ca1fd64547311f403674"
+    },
+    {
       "date": "2026-12-05",
       "path": "entries/2026-12-05.json",
       "sha256": "20bd0e4fb51d4c85927380b515bbc52dfa833a0b7dd18f37a0c92dd82d80755b"
