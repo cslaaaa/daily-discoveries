@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-06",
+  "title": "每日实用发现｜拆解四阶公式，筛选地震记录",
+  "intro": "一个把魔方公式变成可逐步查看的色块变化，一个按条件查台网的历史地震记录。",
+  "items": [
+    {
+      "id": "twizzle-4x4-formula",
+      "name": "Twizzle：逐步看四阶魔方公式",
+      "category": "生活",
+      "summary": "大陆直连：未验证。把四阶魔方公式拆成一步步的色块变化。",
+      "useCase": "忘记双层转动怎么转时，不拿实体魔方也能先看清哪些列会动。",
+      "gettingStarted": "打开示例，展开 Playback Options，勾选 Show 2D view，再点下方右弯箭头走一步；Rw 会一起转动右边两层。",
+      "costAndLimits": "网页免费免登录，界面为英文，仍标为 Alpha。云浏览器实测二维逐步播放；三维视图未跑通，大陆普通网络未实测。",
+      "links": [
+        {
+          "label": "四阶公式示例",
+          "url": "https://alpha.twizzle.net/edit/?puzzle=4x4x4&alg=Rw+U2"
+        }
+      ],
+      "verifiedOn": "2026-12-06"
+    },
+    {
+      "id": "cenc-earthquake-catalog-filter",
+      "name": "中国地震台网：地震速报目录查询",
+      "category": "学习",
+      "summary": "大陆直连：未验证。按时间、震级、深度或地区筛选地震记录，查看震中坐标。",
+      "useCase": "想看一段时间里某个地区记录了哪些地震，可以把地震目录按条件缩小后逐条对照。",
+      "gettingStarted": "在地点下拉框选择「国内」，再点「查询」，对照结果里的震级、震中和震源深度。",
+      "costAndLimits": "云浏览器实测无需登录即可筛选并显示结果；未验证下载及大陆普通网络。速报参数可能在正式编目时修订。",
+      "links": [
+        {
+          "label": "台网目录查询",
+          "url": "https://data.earthquake.cn/datashare/report.shtml?PAGEID=earthquake_subao"
+        }
+      ],
+      "verifiedOn": "2026-12-06"
+    }
+  ]
+}
