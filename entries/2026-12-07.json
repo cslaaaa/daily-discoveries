@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-07",
+  "title": "每日实用发现｜查日落后的天光，反查数列",
+  "intro": "一个用来安排傍晚拍照，一个用来给手头的整数序列找线索。",
+  "items": [
+    {
+      "id": "tianmu-twilight-calculator",
+      "name": "天幕空间站：日出日落与晨昏计算器",
+      "category": "生活",
+      "summary": "大陆直连：未验证。按地点和日期计算日出、日落以及日落后各阶段的结束时间。",
+      "useCase": "安排傍晚拍照时，不只看太阳几点落下，也能估算天边还有多久的余光。",
+      "gettingStarted": "点「杭州」，填 2026-12-07，再点「计算」；结果显示日落 16:59，民用昏影终 17:25。",
+      "costAndLimits": "云浏览器实测免费免登录，城市切换和指定日期计算正常；大陆普通网络未实测。结果是天文计算，不含云量和建筑、地形遮挡。",
+      "links": [
+        {
+          "label": "晨昏时间计算器",
+          "url": "https://tianmu.org.cn/tianmu/pages/tools/twilight.html"
+        }
+      ],
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "id": "oeis-sequence-lookup",
+      "name": "OEIS：用前几项反查整数数列",
+      "category": "学习",
+      "summary": "大陆直连：未验证。输入几个连续整数，查找吻合的已知数列、公式和应用。",
+      "useCase": "做组合计数或写枚举程序时，用小规模结果找可能的规律，再自己验证。",
+      "gettingStarted": "打开示例或在 Search Query 输入 1,2,5,14,42,132；首条是卡特兰数 A000108，可顺着看公式和解释。",
+      "costAndLimits": "云浏览器实测搜索免费免登录，界面以英语为主；大陆普通网络未实测。前几项吻合不代表规律唯一。",
+      "links": [
+        {
+          "label": "数列搜索示例",
+          "url": "https://oeis.org/search?q=1%2C2%2C5%2C14%2C42%2C132"
+        }
+      ],
+      "verifiedOn": "2026-12-07"
+    }
+  ]
+}
