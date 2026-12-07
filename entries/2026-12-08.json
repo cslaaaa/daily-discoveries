@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-08",
+  "title": "每日实用发现｜查词的用法，给关系图自动排版",
+  "intro": "一个从真实语料找词的用法，一个自动排开挤在一起的节点。",
+  "items": [
+    {
+      "id": "pku-ccl-concordance",
+      "name": "北大 CCL：查一个词在原文里怎么用",
+      "category": "学习",
+      "summary": "大陆直连：未验证。输入词语，查真实语料里的前后文、作品和年代。",
+      "useCase": "改稿时拿不准词语的用法，可以对照几条原文，看看它通常接什么动作。",
+      "gettingStarted": "在「普通查询」输入「不由分说」并点查询；结果同时显示词语前后的文字，并可点「上下文」。",
+      "costAndLimits": "云浏览器实测普通查询免费、免登录，返回 1,315 条；未测试下载或大陆普通网络。条数只代表所选语料库。",
+      "links": [
+        {
+          "label": "打开北大 CCL 语料库",
+          "url": "https://corpus.pku.edu.cn/index"
+        }
+      ],
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "id": "yed-live-auto-layout",
+      "name": "yEd Live：给关系图自动排版",
+      "category": "效率工具",
+      "summary": "大陆直连：未验证。已有连线不用重画，换一种算法就能重新排列整张关系图。",
+      "useCase": "梳理人物关系或项目依赖时，把精力留给关系本身，不用手挪每个方框。",
+      "gettingStarted": "点 Open sample diagram，选 Genealogy 下第一张图，再点 Layout → Organic → Apply，看看节点如何重新排开。",
+      "costAndLimits": "云浏览器实测样例和自动排版免费、免登录。未核实大陆普通网络；普通排版不需要使用 AI 或云存储。",
+      "links": [
+        {
+          "label": "打开 yEd Live 编辑器",
+          "url": "https://www.yworks.com/yed-live/"
+        }
+      ],
+      "verifiedOn": "2026-12-08"
+    }
+  ]
+}
