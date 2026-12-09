@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-10",
+  "title": "每日实用发现｜选对时区，查杭州两天天气",
+  "intro": "一个给定时任务选时区，一个直接看杭州城区今天和明天的天气。两条都实测了实际使用入口。",
+  "items": [
+    {
+      "id": "iana-zonenow-timezone-picker",
+      "name": "IANA 时区表：给定时任务选时区",
+      "category": "开发",
+      "summary": "大陆直连：已验证。查可用于程序配置的时区名，避免只填固定 UTC 偏移而忽略夏令时。",
+      "useCase": "给跨时区定时任务配置当地时间，例如同属美国山地时间的凤凰城和丹佛，夏天的 UTC 偏移并不相同。",
+      "gettingStarted": "打开纯文本表，按 Ctrl+F 搜 Asia/Shanghai；第三列就是时区名。再比较 America/Phoenix 和 America/Denver 两行。",
+      "costAndLimits": "公开、免登录。12 月 10 日杭州和广州电信、上海联通探针均取到完整的 91 行数据。此表按现在起的规则分组，不适合查历史时差。",
+      "links": [
+        {
+          "label": "打开 IANA 时区表",
+          "url": "https://data.iana.org/time-zones/tzdb/zonenow.tab"
+        }
+      ],
+      "verifiedOn": "2026-12-10"
+    },
+    {
+      "id": "zhejiang-weather-hangzhou-48h",
+      "name": "浙江天气网：杭州城区今明预报",
+      "category": "生活",
+      "summary": "大陆直连：已验证。直接比较杭州城区今天和明天的雨情、最高最低温和风力。",
+      "useCase": "安排两天内的通勤或户外活动时，快速判断哪天更需要带伞。",
+      "gettingStarted": "打开杭州城区预报，直接看「今天」「明天」两张卡片的天气、温度和风力。",
+      "costAndLimits": "免费、免登录。12 月 10 日杭州电信、广州移动、上海联通探针均读到今明两天预报数据；本次结论只覆盖这两天的文字预报，不含雷达图或其他城市。",
+      "links": [
+        {
+          "label": "打开杭州城区预报",
+          "url": "https://zj.weather.com.cn/weather/101210101.shtml"
+        }
+      ],
+      "verifiedOn": "2026-12-10"
+    }
+  ]
+}
