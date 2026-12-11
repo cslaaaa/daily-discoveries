@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-12",
+  "title": "三档地图色板与银行牌价对照",
+  "intro": "一份可以直接拿来做分级图的色板，一张能区分现汇和现钞的官方牌价表。",
+  "items": [
+    {
+      "id": "colorbrewer-bugn-three-class-gpl",
+      "name": "ColorBrewer：三档蓝绿地图色板",
+      "category": "艺术",
+      "summary": "大陆直连：已验证。用由浅到深的三档蓝绿色，表示地图上的低、中、高。",
+      "useCase": "适合给同一个数值做三个等级，例如把各区域的覆盖率分档；不适合用来区分三个没有高低之分的类别。",
+      "gettingStarted": "打开 BuGn 三档色板文件，用文本编辑器复制三行 RGB，也可以作为 .gpl 色板导入 GIMP。",
+      "costAndLimits": "该公开文件无需登录。12 月 12 日从北京移动与上海联通实测返回完整色板文本；验证范围为这个 .gpl 文件。",
+      "links": [
+        {
+          "label": "BuGn 三档色板文件",
+          "url": "https://colorbrewer2.org/export/gpl/BuGn_3.gpl"
+        }
+      ],
+      "verifiedOn": "2026-12-12"
+    },
+    {
+      "id": "boc-fx-quote-table-cash-vs-remittance",
+      "name": "中国银行外汇牌价：分清现汇和现钞",
+      "category": "生活",
+      "summary": "大陆直连：已验证。同一币种的现汇、现钞买入价和卖出价分列，不必把不同口径混成一个汇率。",
+      "useCase": "做出行预算时，可以先核对公开牌价的口径和发布时间，不把中行折算价当作成交价。",
+      "gettingStarted": "打开表格，按 Ctrl+F 搜「澳大利亚元」，先看发布时间，再对照同一行的现汇卖出价和现钞卖出价。",
+      "costAndLimits": "公开牌价表无需登录，单位为 100 外币折合人民币；实际价格以交易渠道为准。12 月 12 日从北京移动与上海联通实测返回牌价表正文及报价行。",
+      "links": [
+        {
+          "label": "中国银行外汇牌价表",
+          "url": "https://www.boc.cn/sourcedb/whpj/"
+        }
+      ],
+      "verifiedOn": "2026-12-12"
+    }
+  ]
+}
